@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ics23006_auction-dapp/static/css/main.03a688b0.css",
+    "main.js": "/ics23006_auction-dapp/static/js/main.552d4672.js",
+    "static/js/453.6f00de0e.chunk.js": "/ics23006_auction-dapp/static/js/453.6f00de0e.chunk.js",
+    "index.html": "/ics23006_auction-dapp/index.html",
+    "main.03a688b0.css.map": "/ics23006_auction-dapp/static/css/main.03a688b0.css.map",
+    "main.552d4672.js.map": "/ics23006_auction-dapp/static/js/main.552d4672.js.map",
+    "453.6f00de0e.chunk.js.map": "/ics23006_auction-dapp/static/js/453.6f00de0e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03a688b0.css",
+    "static/js/main.552d4672.js"
+  ]
+}
